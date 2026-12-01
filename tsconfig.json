@@ -2,7 +2,7 @@
     "compilerOptions": {
         "outDir": "dist",
         "target": "es2022",
-        "module": "commonjs",
+        "module": "preserve",
         "declaration": false,
         "strict": true,
         "esModuleInterop": true,
@@ -11,7 +11,7 @@
         "noImplicitAny": true,
         "noImplicitReturns": true,
         "sourceMap": true,
-        "moduleResolution": "node",
+        "moduleResolution": "bundler",
         "forceConsistentCasingInFileNames": true,
         "types": [
             "vitest/globals"

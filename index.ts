@@ -1,9 +1,10 @@
 import minimist from 'minimist';
+
 import { printAnswer, type ProgramBase, readFileToArray } from './utils';
 
 const argv = minimist(process.argv.slice(2));
 
-const day = argv.day || process.env.DAY || (new Date()).getDate();
+const day = argv.day ?? process.env.DAY ?? (new Date()).getDate();
 
 console.log(`Running day ${day}`);
 console.log('----------------');
@@ -33,4 +34,4 @@ async function main() {
     printAnswer(part2Answer);
 }
 
-main();
+void main();

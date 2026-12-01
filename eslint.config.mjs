@@ -1,10 +1,11 @@
-import base from '@juuso.piikkila/eslint-config-typescript/configurations/base/index.mjs';
-import typescript from '@juuso.piikkila/eslint-config-typescript/configurations/typescript/index.mjs';
-import { defineConfig } from 'eslint/config';
+import createConfig from '@juuso.piikkila/eslint-config-typescript';
 
-export default defineConfig([
-    ...base,
-    ...typescript,
+export default createConfig(
+    {
+        ignores: [
+            'coverage/',
+        ],
+    },
     {
         rules: {
             'no-console': 'off',
@@ -19,8 +20,7 @@ export default defineConfig([
         files: ['template/*.ts'],
         rules: {
             'no-unused-vars': 'off',
-            'canonical/filename-match-exported': 'off',
             '@typescript-eslint/no-unused-vars': 'off',
         },
     },
-]);
+);

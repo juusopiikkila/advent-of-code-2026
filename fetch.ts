@@ -5,8 +5,8 @@ import minimist from 'minimist';
 
 const argv = minimist(process.argv.slice(2));
 
-const year = argv.year || (new Date()).getFullYear();
-const day = argv.day || (new Date()).getDate();
+const year = argv.year ?? (new Date()).getFullYear();
+const day = argv.day ?? (new Date()).getDate();
 const sessionToken = process.env.SESSION_TOKEN;
 
 if (!sessionToken) {
@@ -60,4 +60,4 @@ async function main() {
     console.log(`Link to day ${day}: https://adventofcode.com/${year}/day/${day}`);
 }
 
-main();
+void main();
